@@ -11,6 +11,10 @@ Mindshare is a platform for sharing and collaborating on ideas. Users can create
 - **Member Management**: Invite, edit, and remove team members (admin features).
 - **Responsive UI**: Built with React, TypeScript, and Tailwind CSS for a smooth user experience.
 
+## Screenshots
+![Screenshot 1](/frontend/public/MainScreen.png)
+![Screenshot 2](/frontend/public/NewIdea.png)
+
 ## Tech Stack
 
 ### Backend
